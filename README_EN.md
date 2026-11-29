@@ -68,8 +68,18 @@
   <em>Every project is an opportunity to learn something new and get a little better.</em>
 </p>
 
+---
+
 <p align="center">
   Thanks for stopping by!
+</p>
+
+<p align="center">
+  <img
+    src="./RBlogoFundoClaro.png"
+    alt"Rafaela Bosso logo"
+    width="190"
+  />
 </p>
 
 <!-- Matching gradient footer -->
