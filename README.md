@@ -29,70 +29,25 @@
 <h2>🪻 Sobre mim</h2>
 
 <p>
-  Sou estudante de <strong>Gestão da Tecnologia da Informação</strong> e estou construindo minha base em programação e desenvolvimento de software. Gosto de aprender na prática, transformar estudos em projetos e acompanhar minha evolução por meio do código.
+  Sou estudante de <strong>Gestão da Tecnologia da Informação</strong> e estou desenvolvendo meus conhecimentos em programação e desenvolvimento de software. 
 </p>
 
 <ul>
   <li>🐍 Atualmente, foco meus estudos em <strong>Python</strong> e lógica de programação.</li>
-  <li>🧩 Pratico criando projetos que resolvem problemas simples do dia a dia.</li>
-  <li>🌱 Aqui compartilho projetos, experimentos e aprendizados ao longo da minha jornada em tecnologia.</li>
+  <li>🧩 Desenvolvo projetos pessoais para praticar conceitos e aprimorar minhas habilidades.</li>
 </ul>
 
-<h2>🛠️ Tecnologias em estudo e prática</h2>
+<h2>💻 Tecnologias e ferramentas</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-D9B5F5?style=for-the-badge&logo=python&logoColor=49345E" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-B9E5D0?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-E8C6F5?style=for-the-badge&logo=git&logoColor=593768" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-C5E9D5?style=for-the-badge&logo=linux&logoColor=315E4B" alt="Linux" />
-  <img src="https://img.shields.io/badge/C-F2B5D4?style=for-the-badge&logo=c&logoColor=663D54" alt="Linguagem C" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,c,sqlite,git,github,linux" />
+  </a>
 </p>
 
 <p align="center">
   <em>Aprendendo e praticando continuamente.</em>
 </p>
-
-
-
-<h2>💻 Projetos em destaque</h2>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/RafaelaBosso/VagasDash">VagasDash</a></h3>
-      <p>Aplicação web para organizar candidaturas e acompanhar etapas de processos seletivos.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-D9B5F5?style=flat-square&logo=python&logoColor=49345E" alt="Python" />
-        <img src="https://img.shields.io/badge/Streamlit-F7C6D9?style=flat-square&logo=streamlit&logoColor=6B344B" alt="Streamlit" />
-        <img src="https://img.shields.io/badge/SQLite-B9E5D0?style=flat-square" alt="SQLite" />
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/RafaelaBosso/gerenciador-de-tarefas-py">Gerenciador de Tarefas em Python</a></h3>
-      <p>Um gerenciador de tarefas executado pelo terminal, desenvolvido em Python, com persistência dos dados em um arquivo CSV.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-D9B5F5?style=flat-square&logo=python&logoColor=49345E" alt="Python" />
-        <img src="https://img.shields.io/badge/CSV-B9E5D0?style=flat-square" alt="CSV" />
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/RafaelaBosso/gerenciador-de-tarefas-c">Gerenciador de Tarefas em C</a></h3>
-      <p>Um gerenciador de tarefas executado pelo terminal, desenvolvido em C, com persistência dos dados em um arquivo CSV.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C-F2B5D4?style=flat-square&logo=c&logoColor=663D54" alt="Linguagem C" />
-        <img src="https://img.shields.io/badge/CSV-B9E5D0?style=flat-square" alt="CSV" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/RafaelaBosso?tab=repositories">
-    <img src="https://img.shields.io/badge/Explorar%20todos%20os%20projetos-B9E5D0?style=for-the-badge&logo=github&logoColor=315E4B" alt="Explorar todos os projetos" />
-  </a>
-</p>
-
-
 
 <h2>📈 Meu GitHub</h2>
 
@@ -108,7 +63,6 @@
     height="165"
   />
 </p>
-
 
 <p align="center">
   <em>Cada projeto é uma oportunidade de aprender algo novo e melhorar um pouco mais.</em>
