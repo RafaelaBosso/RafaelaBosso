@@ -68,8 +68,19 @@
   <em>Cada projeto é uma oportunidade de aprender algo novo e melhorar um pouco mais.</em>
 </p>
 
+---
+
+
 <p align="center">
   Obrigada pela visita!
+</p>
+
+<p align="center">
+  <img
+    src="./RBlogoFundoClaro.png"
+    alt="Logotipo pessoal de Rafaela Bosso"
+    width="190"
+  />
 </p>
 
 <!-- Rodapé em degradê combinando com o cabeçalho -->
